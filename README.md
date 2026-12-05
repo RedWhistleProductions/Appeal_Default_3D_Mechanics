@@ -8,7 +8,7 @@ external library or dependency on another plugin repository.
 
 Run `make` to build and `make test` for native tests. Windows produces
 `Appeal_Default_3D_Mechanics.dll`; Linux produces `Appeal_Default_3D_Mechanics.so`.
-Keep the project beneath `Resources/Modules/Appeal_Module_Mechanics/`. On Windows,
+Keep the project beneath `Modules/Appeal_Module_Mechanics/`. On Windows,
 run `powershell -NoProfile -ExecutionPolicy Bypass -File Packaging/Windows/Install.ps1`
 to build in place; `-AppealResources <path>` copies into another installation.
 The current Mechanics module bridge is required and is built separately.
